@@ -1029,4 +1029,7 @@ html[data-hc] a:focus-visible, html[data-hc] button:focus-visible, html[data-hc]
 .care-strip img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 12px; display: block; background: #eef4f5; }
 .care-box .go { flex: none; color: var(--teal-dark); }
 .bm-gender{margin-bottom:10px}.bm-gender button{min-height:36px;padding:0 18px;font-size:14px}
-.site-foot .sf-count { margin-top: 10px; font-size: 0.8rem; color: var(--teal-dark); font-weight: 700; }
+.site-foot .sf-count { display: inline-flex; align-items: center; gap: 8px; margin: 12px auto 0; padding: 8px 16px; border-radius: 999px; background: #e7f6f3; border: 1.5px solid #b9e3dc; color: var(--teal-dark); font-size: 0.9rem; font-weight: 700; }
+.site-foot .sf-count[hidden] { display: none; }
+.site-foot .sf-count b { font-size: 1.15rem; font-weight: 900; color: var(--navy); font-variant-numeric: tabular-nums; }
+.site-foot .sf-count .sf-ico { flex: none; }
