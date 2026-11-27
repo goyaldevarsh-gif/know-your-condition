@@ -1033,3 +1033,5 @@ html[data-hc] a:focus-visible, html[data-hc] button:focus-visible, html[data-hc]
 .site-foot .sf-count[hidden] { display: none; }
 .site-foot .sf-count b { font-size: 1.15rem; font-weight: 900; color: var(--navy); font-variant-numeric: tabular-nums; }
 .site-foot .sf-count .sf-ico { flex: none; }
+.site-foot .sf-count { white-space: nowrap; width: max-content; max-width: 100%; }
+.site-foot { text-align: center; }

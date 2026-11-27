@@ -24,12 +24,12 @@ const langs: Lang[] = lang ? [lang] : ['en', 'hi'];
     <svg class="sf-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="9" cy="8" r="3.2" fill="currentColor"/><path d="M2.5 19c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6z" fill="currentColor"/><circle cx="17" cy="9" r="2.4" fill="currentColor" opacity=".6"/><path d="M16.5 13.2c3 .1 5 2 5 4.8h-4.2c0-1.9-.4-3.4-.8-4.8z" fill="currentColor" opacity=".6"/></svg>
     {lang ? (
       lang === 'hi'
-        ? <span>आप जैसे <b data-visitors-n></b> लोग इसे पढ़ चुके हैं</span>
-        : <span><b data-visitors-n></b> people like you have already read this</span>
+        ? <span><b data-visitors-n></b> लोगों ने पढ़ा</span>
+        : <span><b data-visitors-n></b> people have read this</span>
     ) : (
       <>
-        <span class="l-hi">आप जैसे <b data-visitors-n></b> लोग इसे पढ़ चुके हैं</span>
-        <span class="l-en"><b data-visitors-n></b> people like you have already read this</span>
+        <span class="l-hi"><b data-visitors-n></b> लोगों ने पढ़ा</span>
+        <span class="l-en"><b data-visitors-n></b> people have read this</span>
       </>
     )}
   </p>
