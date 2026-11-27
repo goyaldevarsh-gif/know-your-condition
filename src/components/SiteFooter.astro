@@ -20,4 +20,26 @@ const langs: Lang[] = lang ? [lang] : ['en', 'hi'];
       <p class="sf-rights"><span class="l-en" lang="en">{t(site.rights, 'en')}</span><span class="l-hi" lang="hi">{t(site.rights, 'hi')}</span></p>
     </>
   )}
+  <p class="sf-count" data-visitors hidden>
+    {lang ? (
+      <>{lang === 'hi' ? 'अब तक ' : ''}<b data-visitors-n></b>{lang === 'hi' ? ' लोगों ने इस जानकारी से फ़ायदा उठाया' : ' people have used this guide so far'}</>
+    ) : (
+      <><span class="l-hi">अब तक <b data-visitors-n></b> लोगों ने इस जानकारी से फ़ायदा उठाया</span><span class="l-en"><b data-visitors-n></b> people have used this guide so far</span></>
+    )}
+  </p>
 </footer>
+<script is:inline>
+  (function () {
+    var box = document.querySelector('[data-visitors]');
+    if (!box || !window.fetch) return;
+    fetch('https://kyc-devarsh.goatcounter.com/counter/TOTAL.json')
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) {
+        var n = d && (d.count_unique || d.count);
+        if (!n) return;
+        box.querySelectorAll('[data-visitors-n]').forEach(function (b) { b.textContent = n; });
+        box.hidden = false;
+      })
+      .catch(function () {});
+  })();
+</script>
